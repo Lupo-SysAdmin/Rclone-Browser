@@ -1,21 +1,17 @@
 # Rclone Browser
 
-Una interfaz gráfica nativa y fácil de usar para [Rclone](https://github.com/Lupo-SysAdmin/Rclone-Browser).
+[![Español](https://img.shields.io/badge/Language-Espa%C3%B1ol-39D3C5?style=for-the-badge)](README.es.md)
 
-## Instalación Automática en tu menu de aplicacones.
-Para compilar e instalar la aplicación en tu sistema Linux, sigue estos pasos:
+A native, easy-to-use graphical interface for [Rclone](https://rclone.org/).
 
-1. **Clonar el repositorio:**
-  git clone https://github.com/Lupo-SysAdmin/Rclone-Browser.git
+## Build and install on Linux
 
-2. **Entrar a la carpeta:**
-  cd Rclone-Browser
+To build and install the application and add it to your application menu:
 
-3. **Dar permisos de ejecucion:**
-  chmod +x install.sh
-
-4. **Ejecutar el instalador:**
-   ./install.sh
-
-5. **Actualizar el menu de aplicaciones:**
-  sudo update-desktop-database
+```bash
+git clone https://github.com/Lupo-SysAdmin/Rclone-Browser.git
+cd Rclone-Browser
+chmod +x install.sh
+./install.sh
+sudo update-desktop-database
+```
